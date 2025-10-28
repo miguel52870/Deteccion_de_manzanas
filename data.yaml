@@ -1,0 +1,10 @@
+# data.yaml
+# Rutas relativas a la carpeta donde ejecutas el entrenamiento (yolo_manzanas_auto/)
+train: dataset/images/train
+val: dataset/images/val
+
+# Número de clases (solo 'manzana')
+nc: 1
+
+# Nombres de las clases
+names: ['manzana']
